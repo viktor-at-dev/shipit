@@ -1,0 +1,9 @@
+{
+  "Nairobi": ["Westlands", "Dagoretti", "Lang'ata", "Kasarani", "Embakasi", "Starehe", "Kamukunji", "Roysambu"],
+  "Kiambu": ["Thika", "Ruiru", "Kikuyu", "Limuru", "Kiambu Town", "Kabete", "Juja", "Githunguri"],
+  "Machakos": ["Machakos Town", "Athi River / Mavoko", "Kangundo", "Matungulu", "Yatta", "Mwala"],
+  "Mombasa": ["Mvita", "Nyali", "Kisauni", "Likoni", "Changamwe", "Jomvu"],
+  "Nakuru": ["Nakuru East", "Nakuru West", "Naivasha", "Gilgil", "Njoro", "Molo"],
+  "Kisumu": ["Kisumu Central", "Kisumu East", "Kisumu West", "Seme", "Nyando", "Muhoroni"],
+  "Uasin Gishu": ["Ainabkoi / Eldoret", "Kapseret", "Kesses", "Moiben", "Soy", "Turbo"]
+}
