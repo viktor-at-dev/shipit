@@ -50,7 +50,7 @@ export default function OrderSummaryCard({ cartItems = [], selectedCounty }) {
 
         {selectedCounty && (
           <p className="text-xs text-emerald-400 bg-emerald-950/50 p-2 rounded border border-emerald-800/50 mt-1">
-            🚚 Est. Shipping: <strong>{estimatedDays}</strong>
+             Est. Shipping: <strong>{estimatedDays}</strong>
           </p>
         )}
       </div>
